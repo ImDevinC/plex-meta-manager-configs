@@ -1,4 +1,4 @@
-FROM golang:1.27.4 AS differ
+FROM golang:1.27.5 AS differ
 
 WORKDIR /usr/src/app
 
